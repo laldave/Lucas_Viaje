@@ -49,7 +49,12 @@ A5.2
 | 5. SPF, DKIM y DMARC | Pulsando en "Mostrar original" en el correo recibido | Que los tres pongan PASS | Los tres salen como PASS |
 | 6. Servidores | Mirando las líneas `Received` en el original | Ver por cuántos servidores ha pasado | Ha pasado por 4 servidores |
 
-[Fase 2 ](https://docs.google.com/document/d/1xhK5atr3HfGcM697cGaBPgYq702--pM9osQZhwrEJeE/edit?usp=sharing)
+| Captura de verificación | Explicación |
+| :---: | :--- |
+| ![Verificación filtro puig](fase2_captura_1.png) | **1. Comprobación del filtro (`puig`):** Se verifica que el correo enviado con el asunto *"prueba puig"* recibe automáticamente la etiqueta verde `Institut` y se muestra dentro de la búsqueda `label:institut`. |
+| ![Respuesta con comprobación](fase2_captura_2.png) | **2. Recepción de respuesta y verificación:** Se recibe la respuesta del compañero adjuntando la captura de pantalla que confirma la correcta recepción y etiquetado del correo. |
+| ![Configuración POP](fase2_captura_3.png) | **3. Habilitación de descarga POP:** Configuración en los ajustes de Gmail donde se verifica que el acceso POP está habilitado y configurado para conservar una copia de los mensajes en Recibidos. |
+```[cite: 8]
 
 
 
