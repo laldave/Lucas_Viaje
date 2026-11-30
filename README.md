@@ -22,9 +22,19 @@ El protocolo IMAP sincroniza los correos directamente en el servidor, permitiend
 
 [Fase 1](https://docs.google.com/document/d/1nIOFQVvRgHa-kPrlXNWAYicLxtT7HF6pouiO_5Q6MAw/edit?usp=sharing)
 
-Verificacion de imagenes
 
-<img width="576" height="404" alt="Code_Generated_Image" src="https://github.com/user-attachments/assets/0247a578-5d23-4ecf-9505-5b66deb82440" />
+| Captura de verificación | Explicación |
+| :---: | :--- |
+| ![Creación de etiqueta] <img width="576" height="404" alt="Code_Generated_Image(1)" src="https://github.com/user-attachments/assets/3f71c28f-20d6-4bfb-b2fc-7b5d0ec1ef3c" />
+ | **1. Creación de etiqueta:** Se crea la etiqueta `institut` desde la configuración de Gmail para organizar los correos académicos. |
+| ![Filtro por remitentes]<img width="751" height="655" alt="Code_Generated_Image(2)" src="https://github.com/user-attachments/assets/7a7f4ba0-93e7-453f-badf-f22802cfb4ff" />
+ | **2. Filtro por remitentes:** Filtro configurado para que los correos procedentes de `caridadcastillo@elpuig.xeill.net` y `rusben@elpuig.xeill.net` se marquen siempre como importantes. |
+| ![Filtro puig]<img width="761" height="652" alt="Code_Generated_Image(3)" src="https://github.com/user-attachments/assets/84e359b1-608f-460e-b6e1-816070fa81dc" />
+ | **3. Filtro por palabra clave (`puig`):** Todo mensaje que contenga la palabra `puig` recibe automáticamente la etiqueta `Institut`. |
+| ![Filtro publicidad]<img width="751" height="655" alt="Code_Generated_Image(4)" src="https://github.com/user-attachments/assets/eb9e71cf-734f-4d8c-9b6b-1d3e5525e6f8" />
+| **4. Filtro de publicidad (`publicitat`):** Los correos que contienen la palabra `publicitat` se clasifican directamente en la pestaña *Promociones*. |
+| ![Respuesta automática]<img width="1459" height="446" alt="Code_Generated_Image(5)" src="https://github.com/user-attachments/assets/37c10566-afed-4bbf-9f1a-2df1bd431fe6" />
+| **5. Respuesta automática:** Configuración de respuesta automática activada a partir del 19 de noviembre con el asunto *"estoy de vacaciones"*. |
 
 A5.2
 
