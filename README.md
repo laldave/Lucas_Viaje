@@ -21,7 +21,7 @@
 El protocolo IMAP sincroniza los correos directamente en el servidor, permitiendo consultar y gestionar la misma bandeja desde varios dispositivos en tiempo real. En cambio, POP3 descarga los mensajes a un único dispositivo local y, por defecto, los borra del servidor, por lo que no se mantienen sincronizados entre diferentes equipos.
 
 
-| Captura de verificación | Explicación |
+| Captura de verificación |
 | :---: | :--- |
 |  <img width="576" height="404" alt="Code_Generated_Image(1)" src="https://github.com/user-attachments/assets/3f71c28f-20d6-4bfb-b2fc-7b5d0ec1ef3c" />
  | **1. Creación de etiqueta:** Se crea la etiqueta `institut` desde la configuración de Gmail para organizar los correos académicos. |
