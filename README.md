@@ -20,8 +20,6 @@
 ### 2. Diferencia entre IMAP y POP3
 El protocolo IMAP sincroniza los correos directamente en el servidor, permitiendo consultar y gestionar la misma bandeja desde varios dispositivos en tiempo real. En cambio, POP3 descarga los mensajes a un único dispositivo local y, por defecto, los borra del servidor, por lo que no se mantienen sincronizados entre diferentes equipos.
 
-[Fase 1](https://docs.google.com/document/d/1nIOFQVvRgHa-kPrlXNWAYicLxtT7HF6pouiO_5Q6MAw/edit?usp=sharing)
-
 
 | Captura de verificación | Explicación |
 | :---: | :--- |
@@ -33,7 +31,7 @@ El protocolo IMAP sincroniza los correos directamente en el servidor, permitiend
  | **3. Filtro por palabra clave (`puig`):** Todo mensaje que contenga la palabra `puig` recibe automáticamente la etiqueta `Institut`. |
 | ![Filtro publicidad]<img width="751" height="655" alt="Code_Generated_Image(4)" src="https://github.com/user-attachments/assets/eb9e71cf-734f-4d8c-9b6b-1d3e5525e6f8" />
 | **4. Filtro de publicidad (`publicitat`):** Los correos que contienen la palabra `publicitat` se clasifican directamente en la pestaña *Promociones*. |
-| ![Respuesta automática]<img width="1459" height="446" alt="Code_Generated_Image(5)" src="https://github.com/user-attachments/assets/37c10566-afed-4bbf-9f1a-2df1bd431fe6" />
+| ![5]<img width="1459" height="446" alt="Code_Generated_Image(5)" src="https://github.com/user-attachments/assets/37c10566-afed-4bbf-9f1a-2df1bd431fe6" />
 | **5. Respuesta automática:** Configuración de respuesta automática activada a partir del 19 de noviembre con el asunto *"estoy de vacaciones"*. |
 
 A5.2
