@@ -51,14 +51,9 @@ A5.2
 
 | Captura de verificación | Explicación |
 | :---: | :--- |
-| ![Verificación filtro puig]<img width="1830" height="945" alt="Code_Generated_Image(7)" src="https://github.com/user-attachments/assets/f4aa6e1d-51eb-4bb7-be0e-dd321e9c7005" />
-| **1. Comprobación del filtro (`puig`):** Se verifica que el correo enviado con el asunto *"prueba puig"* recibe automáticamente la etiqueta verde `Institut` y se muestra dentro de la búsqueda `label:institut`. |
-| ![Respuesta con comprobación]<img width="1830" height="945" alt="Code_Generated_Image(8)" src="https://github.com/user-attachments/assets/e7733271-27ae-4078-a444-bce550c11dc8" />
- | **2. Recepción de respuesta y verificación:** Se recibe la respuesta del compañero adjuntando la captura de pantalla que confirma la correcta recepción y etiquetado del correo. |
-| ![Configuración POP]<img width="1366" height="224" alt="Code_Generated_Image(9)" src="https://github.com/user-attachments/assets/565b9e9c-1cc4-455a-8955-0f3dfec94df2" />
- | **3. Habilitación de descarga POP:** Configuración en los ajustes de Gmail donde se verifica que el acceso POP está habilitado y configurado para conservar una copia de los mensajes en Recibidos. |
-
-
+| <img width="1830" height="945" alt="Code_Generated_Image(7)" src="https://github.com/user-attachments/assets/f4aa6e1d-51eb-4bb7-be0e-dd321e9c7005" /> | **1. Comprobación del filtro (`puig`):** Se verifica que el correo enviado con el asunto *"prueba puig"* recibe automáticamente la etiqueta verde `Institut` y se muestra dentro de la búsqueda `label:institut`. |
+| <img width="1830" height="945" alt="Code_Generated_Image(8)" src="https://github.com/user-attachments/assets/e7733271-27ae-4078-a444-bce550c11dc8" /> | **2. Recepción de respuesta y verificación:** Se recibe la respuesta del compañero adjuntando la captura de pantalla que confirma la correcta recepción y etiquetado del correo. |
+| <img width="1366" height="224" alt="Code_Generated_Image(9)" src="https://github.com/user-attachments/assets/565b9e9c-1cc4-455a-8955-0f3dfec94df2" /> | **3. Habilitación de descarga POP:** Configuración en los ajustes de Gmail donde se verifica que el acceso POP está habilitado y configurado para conservar una copia de los mensajes en Recibidos. |
 
 
 ---
