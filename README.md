@@ -22,6 +22,9 @@ El protocolo IMAP sincroniza los correos directamente en el servidor, permitiend
 
 [Fase 1](https://docs.google.com/document/d/1nIOFQVvRgHa-kPrlXNWAYicLxtT7HF6pouiO_5Q6MAw/edit?usp=sharing)
 
+Verificacion de imagenes
+[file-tag: code-generated-file-0-1764493200]
+
 A5.2
 
 ### 1.Diferencia de IMAP y POP con mis palabras
