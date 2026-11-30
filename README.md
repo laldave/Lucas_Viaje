@@ -21,18 +21,13 @@
 El protocolo IMAP sincroniza los correos directamente en el servidor, permitiendo consultar y gestionar la misma bandeja desde varios dispositivos en tiempo real. En cambio, POP3 descarga los mensajes a un único dispositivo local y, por defecto, los borra del servidor, por lo que no se mantienen sincronizados entre diferentes equipos.
 
 
-| Captura de verificación |
+| Captura de verificación | Explicación |
 | :---: | :--- |
-|  <img width="576" height="404" alt="Code_Generated_Image(1)" src="https://github.com/user-attachments/assets/3f71c28f-20d6-4bfb-b2fc-7b5d0ec1ef3c" />
- | **1. Creación de etiqueta:** Se crea la etiqueta `institut` desde la configuración de Gmail para organizar los correos académicos. |
-| <img width="751" height="655" alt="Code_Generated_Image(2)" src="https://github.com/user-attachments/assets/7a7f4ba0-93e7-453f-badf-f22802cfb4ff" />
- | **2. Filtro por remitentes:** Filtro configurado para que los correos procedentes de `caridadcastillo@elpuig.xeill.net` y `rusben@elpuig.xeill.net` se marquen siempre como importantes. |
-| <img width="761" height="652" alt="Code_Generated_Image(3)" src="https://github.com/user-attachments/assets/84e359b1-608f-460e-b6e1-816070fa81dc" />
- | **3. Filtro por palabra clave (`puig`):** Todo mensaje que contenga la palabra `puig` recibe automáticamente la etiqueta `Institut`. |
-| <img width="751" height="655" alt="Code_Generated_Image(4)" src="https://github.com/user-attachments/assets/eb9e71cf-734f-4d8c-9b6b-1d3e5525e6f8" />
-| **4. Filtro de publicidad (`publicitat`):** Los correos que contienen la palabra `publicitat` se clasifican directamente en la pestaña *Promociones*. |
-| <img width="1459" height="446" alt="Code_Generated_Image(5)" src="https://github.com/user-attachments/assets/37c10566-afed-4bbf-9f1a-2df1bd431fe6" />
-| **5. Respuesta automática:** Configuración de respuesta automática activada a partir del 19 de noviembre con el asunto *"estoy de vacaciones"*. |
+| <img width="576" height="404" alt="Code_Generated_Image(1)" src="https://github.com/user-attachments/assets/3f71c28f-20d6-4bfb-b2fc-7b5d0ec1ef3c" /> | **1. Creación de etiqueta:** Se crea la etiqueta `institut` desde la configuración de Gmail para organizar los correos académicos. |
+| <img width="751" height="655" alt="Code_Generated_Image(2)" src="https://github.com/user-attachments/assets/7a7f4ba0-93e7-453f-badf-f22802cfb4ff" /> | **2. Filtro por remitentes:** Filtro configurado para que los correos procedentes de `caridadcastillo@elpuig.xeill.net` y `rusben@elpuig.xeill.net` se marquen siempre como importantes. |
+| <img width="761" height="652" alt="Code_Generated_Image(3)" src="https://github.com/user-attachments/assets/84e359b1-608f-460e-b6e1-816070fa81dc" /> | **3. Filtro por palabra clave (`puig`):** Todo mensaje que contenga la palabra `puig` recibe automáticamente la etiqueta `Institut`. |
+| <img width="751" height="655" alt="Code_Generated_Image(4)" src="https://github.com/user-attachments/assets/eb9e71cf-734f-4d8c-9b6b-1d3e5525e6f8" /> | **4. Filtro de publicidad (`publicitat`):** Los correos que contienen la palabra `publicitat` se clasifican directamente en la pestaña *Promociones*. |
+| <img width="1459" height="446" alt="Code_Generated_Image(5)" src="https://github.com/user-attachments/assets/37c10566-afed-4bbf-9f1a-2df1bd431fe6" /> | **5. Respuesta automática:** Configuración de respuesta automática activada a partir del 19 de noviembre con el asunto *"estoy de vacaciones"*. |
 
 A5.2
 
