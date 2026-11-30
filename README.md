@@ -23,6 +23,7 @@ El protocolo IMAP sincroniza los correos directamente en el servidor, permitiend
 [Fase 1](https://docs.google.com/document/d/1nIOFQVvRgHa-kPrlXNWAYicLxtT7HF6pouiO_5Q6MAw/edit?usp=sharing)
 
 Verificacion de imagenes
+
 <img width="576" height="404" alt="Code_Generated_Image" src="https://github.com/user-attachments/assets/0247a578-5d23-4ecf-9505-5b66deb82440" />
 
 A5.2
