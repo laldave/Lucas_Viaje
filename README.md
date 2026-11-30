@@ -69,3 +69,15 @@ A5.2
 ### Presupuesto (Máximo 1.500 €)
 - [Presupuesto viaje](https://docs.google.com/spreadsheets/d/15ZpR5sizKqRl2Q-32NgbJl5P0Q300DZPodX3to7W_GE/edit?usp=sharing)
 - [Fase 3](https://docs.google.com/document/d/1DNArW3Sa4cS2-fjxIhQRV4kb7E5uJvgf7DjtaqHeSzQ/edit?usp=sharing)
+
+- | Captura de verificación | Explicación |
+| :---: | :--- |
+| ![Correo enviado con firma]<img width="689" height="347" alt="Code_Generated_Image(10)" src="https://github.com/user-attachments/assets/55fd1bbc-6a40-4563-a4c3-dc1d800d7a3d" />
+ | **1. Envío de correo con firma automática:** Se envía un correo con el asunto *"viaje"* verificando que se incluye automáticamente la firma personalizada (`Lucas Aldave / SMX 1A`). |
+| ![Respuesta con firma]<img width="689" height="347" alt="Code_Generated_Image(11)" src="https://github.com/user-attachments/assets/fc31141d-efa8-4330-b054-b0d0953327a0" />
+| **2. Recepción de respuesta con firma:** Confirmación de respuesta del compañero mostrando también su firma configurada en el pie del mensaje. |
+| ![Lista de tareas]<img width="786" height="376" alt="Code_Generated_Image(12)" src="https://github.com/user-attachments/assets/c7df72b3-97ec-4f21-932f-af2c76011529" />
+| **3. Gestión de tareas (Google Tasks):** Creación de la lista de tareas asociadas al viaje (*revisar maleta*, *permisos de ruta* y *comprar billetes*) con recordatorio programado. |
+| ![Verificación en dos pasos]<img width="965" height="626" alt="Code_Generated_Image(13)" src="https://github.com/user-attachments/assets/961a0d66-e44e-432d-8abe-4f3d82881364" />
+| **4. Verificación en dos pasos (2FA):** Configuración de seguridad de la cuenta de Google con llave de acceso, mensaje de Google y número de teléfono verificados como segundos pasos. |
+
